@@ -1,0 +1,141 @@
+THE WAY HOME - CALAMITY BOSSES
+DogBoss V1.0.0 for Casualties: Unknown
+Credits and asset sources
+========================================================================
+
+THE WAY HOME
+
+Mod author and developer                  supaDFL
+Sponsor and supporter                     missiah
+Community                                 QQ group 1130837492
+
+supaDFL adapted the encounters for Casualties: Unknown and developed the
+exploration, equipment, crafting, story, settings and co-op systems.
+Development and English localization included AI assistance.
+
+Thank you to the group members who tested builds, reported bugs and helped
+us track down multiplayer issues. And thank you to everyone who kept
+going, one descent at a time.
+
+
+ORIGINAL GAMES AND MODS
+
+Casualties: Unknown - Orsoniks
+The original game, its world, characters, survival mechanics and in-game
+environmental assets form the setting for this expansion.
+https://store.steampowered.com/app/4576490/
+
+Terraria - Re-Logic
+The forest pillars and floating islands seen through the rifts use
+Terraria background layers Background_179 through Background_184.
+https://terraria.org/
+
+Calamity Mod - Calamity Mod Team and contributing artists, programmers,
+writers and sound designers
+Calamity Mod for Terraria introduced the Desert Scourge, Providence
+(the Profaned Goddess), the Profaned Guardians and the Devourer of Gods.
+Their designs, lore, encounter mechanics, sprites, effects and sounds
+provided the basis for the adaptations in The Way Home.
+https://steamcommunity.com/sharedfiles/filedetails/?id=2824688072
+https://github.com/CalamityTeam/CalamityModPublic
+
+
+ENCOUNTERS AND ASSETS
+
+Desert Scourge
+Calamity Mod provided the Desert Scourge and Desert Nuisance designs,
+creature sprites, lore artwork and encounter sounds, including the roar,
+summoning, sand blast, hit and death effects. The Way Home integrates
+harvesting, armor crafting and mandible weapons into the base game.
+
+Providence, the Profaned Goddess
+The Providence encounter uses resources from Calamity Mod 2.2.4. The
+original artists and developers of Calamity Mod created the following
+source assets used in the Holy Fire Temple encounter and its rewards.
+
+  * Providence's boss sprite, attack and defense animations, portrait
+    and death silhouette.
+  * The three Profaned Guardian sprites for the Commander, Defender
+    and Healer.
+  * Holy Fire, Holy Blast, Holy Bomb, Holy Flare, Holy Spear, molten
+    projectiles, crystals and crystal shards.
+  * Holy Ray textures, the holy aura, flames, smoke, sparks, trails,
+    explosions and the Providence mark particle.
+  * The Elysian Aegis inventory icon and equipped shield artwork,
+    the Divine Geode icon and the Providence lore illustration.
+  * The Providence Holy Blast impact sound.
+
+The source files come from the CalamityMod NPCs/Providence,
+NPCs/ProfanedGuardians, Projectiles, ExtraTextures, Dusts, Particles,
+Items and Sounds/Custom/Providence directories. Some images were
+converted or repacked for use in Casualties: Unknown.
+
+Devourer of Gods
+Calamity Mod provided the segmented serpent design, boss artwork, lore
+icon, rift and laser effects, attack sounds, segment breaks and death
+effects. Additional sound elements include Calamity's Cryogen effects.
+
+Lore and Chinese localization - Calamity Mod writers and CalamityCN
+The three boss lore entries draw on Calamity Mod's original writing and
+the Simplified Chinese localization by the CalamityCN contributors.
+The corresponding book icons come from Calamity Mod.
+https://steamcommunity.com/sharedfiles/filedetails/?id=2825151264
+
+
+MUSIC
+
+Composer and recording artist             DM DOKURO
+Source                                    Calamity Mod Music
+
+  Desert Scourge         Guardian of the Former Seas
+  Providence             Unholy Insurgency
+  Devourer of Gods       Scourge of the Universe
+                         Universal Collapse
+                         Scourge of the Universe (Eulogy for the Ego)
+  The Way Home ending    Catastrophes Before the Calamity
+
+The Providence theme is from Calamity Mod Music 2.0.5, under
+CalamityModMusic/Sounds/Music/Providence.ogg. The Profaned Guardians
+share this theme when they join the Providence encounter.
+
+Composer's track page
+https://dmdokuro.bandcamp.com/track/unholy-insurgency-2
+
+Artist and soundtrack                     https://dmdokuro.bandcamp.com/
+Calamity Mod Music
+https://steamcommunity.com/sharedfiles/filedetails/?id=2824688266
+
+
+MODDING TOOLS AND DEPENDENCIES
+
+Thank you to the developers and maintainers of the following projects.
+
+  BepInEx and its contributors - plugin loading
+  https://github.com/BepInEx/BepInEx
+
+  Harmony by Andreas Pardeike and contributors - runtime patching
+  https://github.com/pardeike/Harmony
+
+  CUCoreLib contributors - modding support for Casualties: Unknown
+  https://www.nexusmods.com/scavprototype/mods/341
+
+  Casualties Together contributors - multiplayer framework
+  https://github.com/creaturefeaturelarry/casualties-together
+
+  tModLoader contributors - the Terraria modding platform
+  https://github.com/tModLoader/tModLoader
+
+
+RIGHTS AND CONTACT
+
+The Way Home is an unofficial fan project by supaDFL. This project
+is independent of the original game and mod teams.
+
+Third-party art, music, sound effects, text and other materials remain
+the property of their respective creators and rights holders. These
+credits document the sources used in this build. They do not grant
+permission to reuse or redistribute third-party material.
+
+For credit corrections or rights inquiries, please contact supaDFL
+through the mod's distribution page. Please identify the asset and
+include a link to its original source when available.
